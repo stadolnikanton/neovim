@@ -4,7 +4,7 @@ require('core.keymaps')
 require('core.autocmd')
 
 -- LSP
-require('core.lsp')
+-- require('core.lsp')
 
 -- Менеджер плагинов
 require('config.lazy')
